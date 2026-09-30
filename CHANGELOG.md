@@ -1,3 +1,8 @@
+---
+type: note
+title: CHANGELOG — your_persona_ui
+---
+
 # CHANGELOG — your_persona_ui
 
 Format: [Semantic Versioning](https://semver.org/) — **[UNRELEASED]** means not yet tagged/released (no version has shipped yet; the project has not been tagged as of this file's creation).
